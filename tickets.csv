@@ -1,0 +1,321 @@
+text,label
+I was charged twice this month,billing
+"Hi team, I was charged twice this month. Please help!",billing
+"Hello, I was charged twice this month since yesterday.",billing
+"URGENT: I was charged twice this month, can someone check?",billing
+my invoice shows the wrong amount,billing
+"Hi team, my invoice shows the wrong amount. Please help!",billing
+"Hello, my invoice shows the wrong amount since yesterday.",billing
+"URGENT: my invoice shows the wrong amount, can someone check?",billing
+I want a refund for my last payment,billing
+"Hi team, I want a refund for my last payment. Please help!",billing
+"Hello, I want a refund for my last payment since yesterday.",billing
+"URGENT: I want a refund for my last payment, can someone check?",billing
+my card was declined during payment,billing
+"Hi team, my card was declined during payment. Please help!",billing
+"Hello, my card was declined during payment since yesterday.",billing
+"URGENT: my card was declined during payment, can someone check?",billing
+there is an extra fee on my bill,billing
+"Hi team, there is an extra fee on my bill. Please help!",billing
+"Hello, there is an extra fee on my bill since yesterday.",billing
+"URGENT: there is an extra fee on my bill, can someone check?",billing
+I cannot download my receipt,billing
+"Hi team, I cannot download my receipt. Please help!",billing
+"Hello, I cannot download my receipt since yesterday.",billing
+"URGENT: I cannot download my receipt, can someone check?",billing
+the discount code was not applied,billing
+"Hi team, the discount code was not applied. Please help!",billing
+"Hello, the discount code was not applied since yesterday.",billing
+"URGENT: the discount code was not applied, can someone check?",billing
+I am still billed after cancelling,billing
+"Hi team, I am still billed after cancelling. Please help!",billing
+"Hello, I am still billed after cancelling since yesterday.",billing
+"URGENT: I am still billed after cancelling, can someone check?",billing
+please update my credit card details,billing
+"Hi team, please update my credit card details. Please help!",billing
+"Hello, please update my credit card details since yesterday.",billing
+"URGENT: please update my credit card details, can someone check?",billing
+the tax on my invoice looks incorrect,billing
+"Hi team, the tax on my invoice looks incorrect. Please help!",billing
+"Hello, the tax on my invoice looks incorrect since yesterday.",billing
+"URGENT: the tax on my invoice looks incorrect, can someone check?",billing
+my payment is pending for three days,billing
+"Hi team, my payment is pending for three days. Please help!",billing
+"Hello, my payment is pending for three days since yesterday.",billing
+"URGENT: my payment is pending for three days, can someone check?",billing
+I was upgraded to a costly plan without consent,billing
+"Hi team, I was upgraded to a costly plan without consent. Please help!",billing
+"Hello, I was upgraded to a costly plan without consent since yesterday.",billing
+"URGENT: I was upgraded to a costly plan without consent, can someone check?",billing
+money was debited but the order failed,billing
+"Hi team, money was debited but the order failed. Please help!",billing
+"Hello, money was debited but the order failed since yesterday.",billing
+"URGENT: money was debited but the order failed, can someone check?",billing
+I need a GST invoice for my company,billing
+"Hi team, I need a GST invoice for my company. Please help!",billing
+"Hello, I need a GST invoice for my company since yesterday.",billing
+"URGENT: I need a GST invoice for my company, can someone check?",billing
+the renewal price increased without notice,billing
+"Hi team, the renewal price increased without notice. Please help!",billing
+"Hello, the renewal price increased without notice since yesterday.",billing
+"URGENT: the renewal price increased without notice, can someone check?",billing
+my refund has not reached my bank,billing
+"Hi team, my refund has not reached my bank. Please help!",billing
+"Hello, my refund has not reached my bank since yesterday.",billing
+"URGENT: my refund has not reached my bank, can someone check?",billing
+I want to switch to yearly billing,billing
+"Hi team, I want to switch to yearly billing. Please help!",billing
+"Hello, I want to switch to yearly billing since yesterday.",billing
+"URGENT: I want to switch to yearly billing, can someone check?",billing
+the currency on my statement is wrong,billing
+"Hi team, the currency on my statement is wrong. Please help!",billing
+"Hello, the currency on my statement is wrong since yesterday.",billing
+"URGENT: the currency on my statement is wrong, can someone check?",billing
+auto pay took money early,billing
+"Hi team, auto pay took money early. Please help!",billing
+"Hello, auto pay took money early since yesterday.",billing
+"URGENT: auto pay took money early, can someone check?",billing
+my subscription charge is higher than quoted,billing
+"Hi team, my subscription charge is higher than quoted. Please help!",billing
+"Hello, my subscription charge is higher than quoted since yesterday.",billing
+"URGENT: my subscription charge is higher than quoted, can someone check?",billing
+the app crashes when I open it,technical
+"Hi team, the app crashes when I open it. Please help!",technical
+"Hello, the app crashes when I open it since yesterday.",technical
+"URGENT: the app crashes when I open it, can someone check?",technical
+the page keeps loading forever,technical
+"Hi team, the page keeps loading forever. Please help!",technical
+"Hello, the page keeps loading forever since yesterday.",technical
+"URGENT: the page keeps loading forever, can someone check?",technical
+I get a server error on upload,technical
+"Hi team, I get a server error on upload. Please help!",technical
+"Hello, I get a server error on upload since yesterday.",technical
+"URGENT: I get a server error on upload, can someone check?",technical
+the export button does nothing,technical
+"Hi team, the export button does nothing. Please help!",technical
+"Hello, the export button does nothing since yesterday.",technical
+"URGENT: the export button does nothing, can someone check?",technical
+the mobile app freezes on startup,technical
+"Hi team, the mobile app freezes on startup. Please help!",technical
+"Hello, the mobile app freezes on startup since yesterday.",technical
+"URGENT: the mobile app freezes on startup, can someone check?",technical
+search results are not showing,technical
+"Hi team, search results are not showing. Please help!",technical
+"Hello, search results are not showing since yesterday.",technical
+"URGENT: search results are not showing, can someone check?",technical
+notifications stopped working,technical
+"Hi team, notifications stopped working. Please help!",technical
+"Hello, notifications stopped working since yesterday.",technical
+"URGENT: notifications stopped working, can someone check?",technical
+the dashboard charts are blank,technical
+"Hi team, the dashboard charts are blank. Please help!",technical
+"Hello, the dashboard charts are blank since yesterday.",technical
+"URGENT: the dashboard charts are blank, can someone check?",technical
+file upload fails at fifty percent,technical
+"Hi team, file upload fails at fifty percent. Please help!",technical
+"Hello, file upload fails at fifty percent since yesterday.",technical
+"URGENT: file upload fails at fifty percent, can someone check?",technical
+the website is very slow today,technical
+"Hi team, the website is very slow today. Please help!",technical
+"Hello, the website is very slow today since yesterday.",technical
+"URGENT: the website is very slow today, can someone check?",technical
+I see a timeout message while saving,technical
+"Hi team, I see a timeout message while saving. Please help!",technical
+"Hello, I see a timeout message while saving since yesterday.",technical
+"URGENT: I see a timeout message while saving, can someone check?",technical
+the latest update broke the sync,technical
+"Hi team, the latest update broke the sync. Please help!",technical
+"Hello, the latest update broke the sync since yesterday.",technical
+"URGENT: the latest update broke the sync, can someone check?",technical
+video playback keeps stuttering,technical
+"Hi team, video playback keeps stuttering. Please help!",technical
+"Hello, video playback keeps stuttering since yesterday.",technical
+"URGENT: video playback keeps stuttering, can someone check?",technical
+the report downloads as an empty file,technical
+"Hi team, the report downloads as an empty file. Please help!",technical
+"Hello, the report downloads as an empty file since yesterday.",technical
+"URGENT: the report downloads as an empty file, can someone check?",technical
+dark mode makes the text invisible,technical
+"Hi team, dark mode makes the text invisible. Please help!",technical
+"Hello, dark mode makes the text invisible since yesterday.",technical
+"URGENT: dark mode makes the text invisible, can someone check?",technical
+the integration stopped sending data,technical
+"Hi team, the integration stopped sending data. Please help!",technical
+"Hello, the integration stopped sending data since yesterday.",technical
+"URGENT: the integration stopped sending data, can someone check?",technical
+I cannot connect to the API,technical
+"Hi team, I cannot connect to the API. Please help!",technical
+"Hello, I cannot connect to the API since yesterday.",technical
+"URGENT: I cannot connect to the API, can someone check?",technical
+the screen turns white after clicking submit,technical
+"Hi team, the screen turns white after clicking submit. Please help!",technical
+"Hello, the screen turns white after clicking submit since yesterday.",technical
+"URGENT: the screen turns white after clicking submit, can someone check?",technical
+my saved settings disappear after restart,technical
+"Hi team, my saved settings disappear after restart. Please help!",technical
+"Hello, my saved settings disappear after restart since yesterday.",technical
+"URGENT: my saved settings disappear after restart, can someone check?",technical
+the printer option throws an error,technical
+"Hi team, the printer option throws an error. Please help!",technical
+"Hello, the printer option throws an error since yesterday.",technical
+"URGENT: the printer option throws an error, can someone check?",technical
+I forgot my password,account
+"Hi team, I forgot my password. Please help!",account
+"Hello, I forgot my password since yesterday.",account
+"URGENT: I forgot my password, can someone check?",account
+I cannot log in to my account,account
+"Hi team, I cannot log in to my account. Please help!",account
+"Hello, I cannot log in to my account since yesterday.",account
+"URGENT: I cannot log in to my account, can someone check?",account
+the reset link has expired,account
+"Hi team, the reset link has expired. Please help!",account
+"Hello, the reset link has expired since yesterday.",account
+"URGENT: the reset link has expired, can someone check?",account
+my account is locked after many attempts,account
+"Hi team, my account is locked after many attempts. Please help!",account
+"Hello, my account is locked after many attempts since yesterday.",account
+"URGENT: my account is locked after many attempts, can someone check?",account
+I want to change my email address,account
+"Hi team, I want to change my email address. Please help!",account
+"Hello, I want to change my email address since yesterday.",account
+"URGENT: I want to change my email address, can someone check?",account
+the OTP never arrives on my phone,account
+"Hi team, the OTP never arrives on my phone. Please help!",account
+"Hello, the OTP never arrives on my phone since yesterday.",account
+"URGENT: the OTP never arrives on my phone, can someone check?",account
+please delete my profile,account
+"Hi team, please delete my profile. Please help!",account
+"Hello, please delete my profile since yesterday.",account
+"URGENT: please delete my profile, can someone check?",account
+I want to update my username,account
+"Hi team, I want to update my username. Please help!",account
+"Hello, I want to update my username since yesterday.",account
+"URGENT: I want to update my username, can someone check?",account
+two factor authentication is not accepting my code,account
+"Hi team, two factor authentication is not accepting my code. Please help!",account
+"Hello, two factor authentication is not accepting my code since yesterday.",account
+"URGENT: two factor authentication is not accepting my code, can someone check?",account
+someone else signed in to my account,account
+"Hi team, someone else signed in to my account. Please help!",account
+"Hello, someone else signed in to my account since yesterday.",account
+"URGENT: someone else signed in to my account, can someone check?",account
+I have two duplicate accounts to merge,account
+"Hi team, I have two duplicate accounts to merge. Please help!",account
+"Hello, I have two duplicate accounts to merge since yesterday.",account
+"URGENT: I have two duplicate accounts to merge, can someone check?",account
+my profile photo will not change,account
+"Hi team, my profile photo will not change. Please help!",account
+"Hello, my profile photo will not change since yesterday.",account
+"URGENT: my profile photo will not change, can someone check?",account
+I need to add a team member as admin,account
+"Hi team, I need to add a team member as admin. Please help!",account
+"Hello, I need to add a team member as admin since yesterday.",account
+"URGENT: I need to add a team member as admin, can someone check?",account
+my access was removed by mistake,account
+"Hi team, my access was removed by mistake. Please help!",account
+"Hello, my access was removed by mistake since yesterday.",account
+"URGENT: my access was removed by mistake, can someone check?",account
+the verification email is missing,account
+"Hi team, the verification email is missing. Please help!",account
+"Hello, the verification email is missing since yesterday.",account
+"URGENT: the verification email is missing, can someone check?",account
+I want to change my registered mobile number,account
+"Hi team, I want to change my registered mobile number. Please help!",account
+"Hello, I want to change my registered mobile number since yesterday.",account
+"URGENT: I want to change my registered mobile number, can someone check?",account
+I am logged out every few minutes,account
+"Hi team, I am logged out every few minutes. Please help!",account
+"Hello, I am logged out every few minutes since yesterday.",account
+"URGENT: I am logged out every few minutes, can someone check?",account
+my role permissions are wrong,account
+"Hi team, my role permissions are wrong. Please help!",account
+"Hello, my role permissions are wrong since yesterday.",account
+"URGENT: my role permissions are wrong, can someone check?",account
+I cannot reactivate my old account,account
+"Hi team, I cannot reactivate my old account. Please help!",account
+"Hello, I cannot reactivate my old account since yesterday.",account
+"URGENT: I cannot reactivate my old account, can someone check?",account
+please transfer ownership of the workspace,account
+"Hi team, please transfer ownership of the workspace. Please help!",account
+"Hello, please transfer ownership of the workspace since yesterday.",account
+"URGENT: please transfer ownership of the workspace, can someone check?",account
+my package has not arrived,delivery
+"Hi team, my package has not arrived. Please help!",delivery
+"Hello, my package has not arrived since yesterday.",delivery
+"URGENT: my package has not arrived, can someone check?",delivery
+the tracking number does not work,delivery
+"Hi team, the tracking number does not work. Please help!",delivery
+"Hello, the tracking number does not work since yesterday.",delivery
+"URGENT: the tracking number does not work, can someone check?",delivery
+I received the wrong item,delivery
+"Hi team, I received the wrong item. Please help!",delivery
+"Hello, I received the wrong item since yesterday.",delivery
+"URGENT: I received the wrong item, can someone check?",delivery
+the box was damaged when it came,delivery
+"Hi team, the box was damaged when it came. Please help!",delivery
+"Hello, the box was damaged when it came since yesterday.",delivery
+"URGENT: the box was damaged when it came, can someone check?",delivery
+my order is late by a week,delivery
+"Hi team, my order is late by a week. Please help!",delivery
+"Hello, my order is late by a week since yesterday.",delivery
+"URGENT: my order is late by a week, can someone check?",delivery
+the courier marked it delivered but I got nothing,delivery
+"Hi team, the courier marked it delivered but I got nothing. Please help!",delivery
+"Hello, the courier marked it delivered but I got nothing since yesterday.",delivery
+"URGENT: the courier marked it delivered but I got nothing, can someone check?",delivery
+I want to change the shipping address,delivery
+"Hi team, I want to change the shipping address. Please help!",delivery
+"Hello, I want to change the shipping address since yesterday.",delivery
+"URGENT: I want to change the shipping address, can someone check?",delivery
+one item is missing from the parcel,delivery
+"Hi team, one item is missing from the parcel. Please help!",delivery
+"Hello, one item is missing from the parcel since yesterday.",delivery
+"URGENT: one item is missing from the parcel, can someone check?",delivery
+the delivery agent did not call me,delivery
+"Hi team, the delivery agent did not call me. Please help!",delivery
+"Hello, the delivery agent did not call me since yesterday.",delivery
+"URGENT: the delivery agent did not call me, can someone check?",delivery
+can I schedule delivery for the weekend,delivery
+"Hi team, can I schedule delivery for the weekend. Please help!",delivery
+"Hello, can I schedule delivery for the weekend since yesterday.",delivery
+"URGENT: can I schedule delivery for the weekend, can someone check?",delivery
+my shipment is stuck at the warehouse,delivery
+"Hi team, my shipment is stuck at the warehouse. Please help!",delivery
+"Hello, my shipment is stuck at the warehouse since yesterday.",delivery
+"URGENT: my shipment is stuck at the warehouse, can someone check?",delivery
+the product arrived broken,delivery
+"Hi team, the product arrived broken. Please help!",delivery
+"Hello, the product arrived broken since yesterday.",delivery
+"URGENT: the product arrived broken, can someone check?",delivery
+I need express shipping for this order,delivery
+"Hi team, I need express shipping for this order. Please help!",delivery
+"Hello, I need express shipping for this order since yesterday.",delivery
+"URGENT: I need express shipping for this order, can someone check?",delivery
+the parcel was left with a stranger,delivery
+"Hi team, the parcel was left with a stranger. Please help!",delivery
+"Hello, the parcel was left with a stranger since yesterday.",delivery
+"URGENT: the parcel was left with a stranger, can someone check?",delivery
+tracking has not updated in days,delivery
+"Hi team, tracking has not updated in days. Please help!",delivery
+"Hello, tracking has not updated in days since yesterday.",delivery
+"URGENT: tracking has not updated in days, can someone check?",delivery
+I want to return the delivered item,delivery
+"Hi team, I want to return the delivered item. Please help!",delivery
+"Hello, I want to return the delivered item since yesterday.",delivery
+"URGENT: I want to return the delivered item, can someone check?",delivery
+the pickup for my return never happened,delivery
+"Hi team, the pickup for my return never happened. Please help!",delivery
+"Hello, the pickup for my return never happened since yesterday.",delivery
+"URGENT: the pickup for my return never happened, can someone check?",delivery
+you sent the wrong size,delivery
+"Hi team, you sent the wrong size. Please help!",delivery
+"Hello, you sent the wrong size since yesterday.",delivery
+"URGENT: you sent the wrong size, can someone check?",delivery
+the shipping charge was for faster delivery but it came late,delivery
+"Hi team, the shipping charge was for faster delivery but it came late. Please help!",delivery
+"Hello, the shipping charge was for faster delivery but it came late since yesterday.",delivery
+"URGENT: the shipping charge was for faster delivery but it came late, can someone check?",delivery
+my order was sent to my old address,delivery
+"Hi team, my order was sent to my old address. Please help!",delivery
+"Hello, my order was sent to my old address since yesterday.",delivery
+"URGENT: my order was sent to my old address, can someone check?",delivery
