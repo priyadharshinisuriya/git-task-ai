@@ -16,6 +16,7 @@
 <button id="send">Send</button><button id="stop" disabled>Stop</button>
 <p id="status">Ready</p>
 <div id="answer"></div>
+<p id="usage"></p>
 <script>
 const $ = id => document.getElementById(id);
 let controller;
@@ -25,6 +26,7 @@ $("stop").onclick = () => controller.abort();
 $("send").onclick = async () => {
   controller = new AbortController();
   $("answer").textContent = "";
+  $("usage").textContent = "";
   $("status").textContent = "Waiting...";
   $("send").disabled = true;
   $("stop").disabled = false;
@@ -35,7 +37,10 @@ $("send").onclick = async () => {
       body: JSON.stringify({prompt: $("prompt").value}),
       signal: controller.signal
     });
-    if (!response.ok) throw new Error("HTTP " + response.status);
+    if (!response.ok) {
+      const body = await response.json().catch(() => ({}));
+      throw new Error("HTTP " + response.status + " " + (body.detail || ""));
+    }
 
     const reader = response.body.getReader();
     const decoder = new TextDecoder();
@@ -51,6 +56,7 @@ $("send").onclick = async () => {
         if (data === "[DONE]") { finished = true; break; }
         const message = JSON.parse(data);
         if (message.error) failed = message.error;
+        else if (message.usage) $("usage").textContent = message.usage;
         else {
           $("answer").textContent += message.text;
           $("status").textContent = "Streaming...";
