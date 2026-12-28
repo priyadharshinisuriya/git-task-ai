@@ -57,7 +57,8 @@ Return only a JSON object with these keys:
 candidate_name (string, "Unknown" if absent), score (integer 0-100),
 matched_skills (list of strings), missing_skills (list of strings),
 extracted_skills (list of every technical skill in the resume),
-reasoning (string, 2-3 sentences)."""
+reasoning (string, 2-3 sentences).
+"""
 
 
 class Analysis(BaseModel):
