@@ -1,0 +1,30 @@
+
+===== Question 1: What is an API?
+
+--- OpenAI ---
+Model : gemini-3.5-flash-lite
+Answer: An API, or Application Programming Interface, is like a messenger that allows different software applications to talk to each other. It takes a request from your app, sends it to another system, and brings the response back. For example, when a travel app checks flight prices, it uses an airline's API to fetch the live data.
+Tokens: input=21 output=67 total=88
+
+--- Claude ---
+Skipped: ANTHROPIC_API_KEY is not set in .env
+
+===== Question 2: Explain the difference between a list and a tuple in Python.
+
+--- OpenAI ---
+Model : gemini-3.5-flash-lite
+Answer: The primary difference is that lists are mutable, meaning their elements can be changed, added, or removed after creation, whereas tuples are immutable and cannot be modified once defined. Lists are typically used for collections of related items that may change, while tuples are used for fixed data structures. Syntactically, lists are defined using square brackets `[]`, while tuples use parentheses `()`.
+Tokens: input=28 output=76 total=104
+
+--- Claude ---
+Skipped: ANTHROPIC_API_KEY is not set in .env
+
+===== Question 3: What is a token in a large language model?
+
+--- OpenAI ---
+Model : gemini-3.5-flash-lite
+Answer: In a large language model, a token is a fundamental unit of text, which can be a word, part of a word, or even a single punctuation mark. Models do not read raw text directly; instead, they break it down into these smaller chunks and convert them into numerical IDs. The AI then processes these tokens to understand context and generate the next most likely token in a sequence.
+Tokens: input=26 output=78 total=104
+
+--- Claude ---
+Skipped: ANTHROPIC_API_KEY is not set in .env
