@@ -1,0 +1,77 @@
+[
+  {
+    "name": "Asha",
+    "resume": "Name: Asha\nSkills: Python, SQL, Git.",
+    "skills": [
+      "python",
+      "sql",
+      "git"
+    ]
+  },
+  {
+    "name": "Bala",
+    "resume": "Name: Bala\nBuilt REST APIs with FastAPI and stored data in Postgres. Used Docker to deploy.",
+    "skills": [
+      "rest api",
+      "fastapi",
+      "postgresql",
+      "docker"
+    ]
+  },
+  {
+    "name": "Charu",
+    "resume": "Name: Charu\nCleaned sales data with pandas and NumPy, made charts in matplotlib.",
+    "skills": [
+      "pandas",
+      "numpy",
+      "matplotlib"
+    ]
+  },
+  {
+    "name": "Dinesh",
+    "resume": "Name: Dinesh\nSkills: Java, Spring Boot, MySQL. Currently want to learn AWS.",
+    "skills": [
+      "java",
+      "spring boot",
+      "mysql"
+    ]
+  },
+  {
+    "name": "Esha",
+    "resume": "Name: Esha\nTrained a classifier using sklearn and PyTorch. Good communication and teamwork.",
+    "skills": [
+      "scikit-learn",
+      "pytorch"
+    ]
+  },
+  {
+    "name": "Farook",
+    "resume": "Name: Farook\nWrote Airflow pipelines that load data into Snowflake using Python and SQL.",
+    "skills": [
+      "airflow",
+      "snowflake",
+      "python",
+      "sql"
+    ]
+  },
+  {
+    "name": "Gayathri",
+    "resume": "Name: Gayathri\nWeb developer: HTML, CSS, JS, React. No experience with TypeScript yet.",
+    "skills": [
+      "html",
+      "css",
+      "javascript",
+      "react"
+    ]
+  },
+  {
+    "name": "Hari",
+    "resume": "Name: Hari\nIntern. Automated reports with Python, version control on GitHub, dashboards in Power BI and Excel.",
+    "skills": [
+      "python",
+      "github",
+      "power bi",
+      "excel"
+    ]
+  }
+]

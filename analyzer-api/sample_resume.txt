@@ -1,0 +1,4 @@
+Name: Test Candidate
+Skills: Python, SQL, Git, pandas, FastAPI
+Project: Built a REST API that cleans sales data with pandas and stores it in PostgreSQL.
+Learning: Docker
