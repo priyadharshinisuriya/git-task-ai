@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Streaming chat</title>
+<style>
+  body { font-family: sans-serif; max-width: 700px; margin: 30px auto; padding: 0 15px; }
+  textarea { width: 100%; box-sizing: border-box; }
+  button { margin: 8px 8px 8px 0; padding: 6px 18px; }
+  #answer { white-space: pre-wrap; border: 1px solid #999; padding: 12px; min-height: 150px; }
+</style>
+</head>
+<body>
+<h2>Streaming chat</h2>
+<textarea id="prompt" rows="3">Explain how the internet works in 300 words.</textarea>
+<button id="send">Send</button><button id="stop" disabled>Stop</button>
+<p id="status">Ready</p>
+<div id="answer"></div>
+<p id="usage"></p>
+<script>
+const $ = id => document.getElementById(id);
+let controller;
+
+$("stop").onclick = () => controller.abort();
+
+$("send").onclick = async () => {
+  controller = new AbortController();
+  $("answer").textContent = "";
+  $("usage").textContent = "";
+  $("status").textContent = "Waiting...";
+  $("send").disabled = true;
+  $("stop").disabled = false;
+  try {
+    const response = await fetch("/chat/stream", {
+      method: "POST",
+      headers: {"Content-Type": "application/json"},
+      body: JSON.stringify({prompt: $("prompt").value}),
+      signal: controller.signal
+    });
+    if (!response.ok) {
+      const body = await response.json().catch(() => ({}));
+      throw new Error("HTTP " + response.status + " " + (body.detail || ""));
+    }
+
+    const reader = response.body.getReader();
+    const decoder = new TextDecoder();
+    let buffer = "", finished = false, failed = "";
+    while (!finished) {
+      const {value, done} = await reader.read();
+      if (done) break;
+      buffer += decoder.decode(value, {stream: true});
+      const events = buffer.split("\n\n");
+      buffer = events.pop();              // keep any half-received event
+      for (const event of events) {
+        const data = event.replace(/^data: /, "");
+        if (data === "[DONE]") { finished = true; break; }
+        const message = JSON.parse(data);
+        if (message.error) failed = message.error;
+        else if (message.usage) $("usage").textContent = message.usage;
+        else {
+          $("answer").textContent += message.text;
+          $("status").textContent = "Streaming...";
+        }
+      }
+    }
+    $("status").textContent = failed || (finished ? "Done" : "Connection closed early");
+  } catch (error) {
+    $("status").textContent = error.name === "AbortError" ? "Stopped" : "Error: " + error.message;
+  }
+  $("send").disabled = false;
+  $("stop").disabled = true;
+};
+</script>
+</body>
+</html>
